@@ -1,1 +1,1 @@
-### Welcome to the stern wiki!
+### Руководство на Русском (in Russian)
